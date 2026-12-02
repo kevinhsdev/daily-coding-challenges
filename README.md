@@ -1,4 +1,4 @@
-# 🧠 Daily Coding Challenges
+# 🧠 (Daily) Coding Challenges
 
 ![Status](https://img.shields.io/badge/status-em%20andamento-brightgreen)
 
